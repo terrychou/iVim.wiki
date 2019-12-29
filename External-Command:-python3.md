@@ -60,11 +60,15 @@ this appends your directory at the end of the search paths.
 
 **2. Make the script executable**
 
-The script also needs to have the executable permission to be set. You can do this via the vim function **setfperm** (`:help setfperm()`):
+Add the shebang to the first line of the script, so that the system can recognize it:
+
+>>`#!/usr/bin/env python3`
+
+Also the script needs to have the executable permission to be set. You can do this via the vim function **setfperm** (`:help setfperm()`):
 
 >>`:call setfperm('myscript.py', 'rwxr--r--')`
 
-After the above two steps, you can now run your script anywhere at any time:
+After the above steps, you can now run your script anywhere at any time:
 
 >>`:!myscript.py`
 
